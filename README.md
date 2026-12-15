@@ -1,6 +1,9 @@
 # Gaia DR4 Full-Sky Unbound Runaway Star Sweep (`gaiadr4.gaia_source`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25243620.svg)](https://doi.org/10.5281/zenodo.25243620)
+
 > **Status:** Independently checked (`CLEAN_ROOM` blind referee audit in [REFEREE.md](REFEREE.md); all referee edits applied). Unreported runaway/hypervelocity star **candidates** pending ground-based spectroscopic confirmation.
+> **Zenodo Archive:** Version DOI [`10.5281/zenodo.25243620`](https://doi.org/10.5281/zenodo.25243620) · Concept DOI [`10.5281/zenodo.25243619`](https://doi.org/10.5281/zenodo.25243619)
 
 ## Overview
 
